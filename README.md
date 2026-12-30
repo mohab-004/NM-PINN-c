@@ -10,6 +10,17 @@ On **BCI Competition IV Dataset 2a** (9 subjects, trained on Day-1 Training sess
 
 ---
 
+## Table of Contents
+
+- [Architecture & Physics Regularization](#architecture--physics-regularization)
+- [Experimental Results](#experimental-results)
+- [Dataset & Preprocessing](#dataset--preprocessing)
+- [Quick Start](#quick-start)
+- [Repository Structure](#repository-structure)
+- [Authors & Funding](#authors--funding)
+
+---
+
 ## Architecture & Physics Regularization
 
 ![NM-PINN Architecture and Training Objectives](assets/nm_pinn_architecture.png)
