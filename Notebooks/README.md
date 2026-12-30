@@ -51,4 +51,9 @@ Both datasets are **Public** on Kaggle. Attach both via **Add Input** in the Kag
 
 ## Saved Kaggle Runs
 
-<!-- TODO: Add links to saved Kaggle notebook runs -->
+| Model | Kaggle Notebook |
+| :--- | :--- |
+| **NM-PINN** | [aimohab/jac-ecc-nm](https://www.kaggle.com/code/aimohab/jac-ecc-nm) |
+| **EEGNet<sub>8,2</sub>** | [aimohab/jac-ecc-eegnet](https://www.kaggle.com/code/aimohab/jac-ecc-eegnet) |
+| **EEG-Conformer** | [aimohab/jac-ecc-conformer](https://www.kaggle.com/code/aimohab/jac-ecc-conformer) |
+| **EEG-TCNet** | [aimohab/jac-ecc-tcnet](https://www.kaggle.com/code/aimohab/jac-ecc-tcnet) |
